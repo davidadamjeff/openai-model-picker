@@ -1,8 +1,10 @@
 # OpenAI Model Picker
 
-An agent skill that recommends **which AI model and reasoning level to use for a specific task**, weighing quality requirements, measured performance and cost. When the evidence is thin, it designs a small head-to-head trial on your own material instead of guessing.
+**Stop burning quota on max reasoning when medium scores the same—or wasting retries on a model too weak for the job.**
 
-Works with Codex and Claude Code (any agent that reads the Agent Skills `SKILL.md` format).
+An agent skill that recommends **which OpenAI model and reasoning level to use for a specific task**, weighing quality requirements, measured performance, and cost. When the evidence is thin, it designs a small head-to-head trial on your own material instead of guessing.
+
+Works with Codex, Claude Code, and Antigravity (any agent that reads the Agent Skills `SKILL.md` format).
 
 ## What it does
 
@@ -14,10 +16,17 @@ Works with Codex and Claude Code (any agent that reads the Agent Skills `SKILL.m
 
 ## Install
 
+Ask your AI client:
+
+> Install the skill from https://github.com/davidadamjeff/openai-model-picker
+
+Or install manually:
+
 ```bash
 git clone https://github.com/davidadamjeff/openai-model-picker
-cp -r openai-model-picker/openai-model-picker ~/.codex/skills/     # Codex
-cp -r openai-model-picker/openai-model-picker ~/.claude/skills/    # Claude Code
+cp -r openai-model-picker/openai-model-picker ~/.codex/skills/          # Codex
+cp -r openai-model-picker/openai-model-picker ~/.claude/skills/         # Claude Code
+cp -r openai-model-picker/openai-model-picker ~/.gemini/config/skills/  # Antigravity
 ```
 
 ## Example
@@ -26,10 +35,11 @@ cp -r openai-model-picker/openai-model-picker ~/.claude/skills/    # Claude Code
 
 ## Keeping it current
 
-The bundled data is dated: model results and prices were read from OpenAI's GPT-6.2 launch material on 2026-11-18. The skill tells the agent to verify current prices and availability before a firm recommendation. To add a source, follow the checklist at the end of [references/sources.md](openai-model-picker/references/sources.md).
+The bundled data is dated (including OpenAI's GPT-6.2 launch material from 2026-11-18 and [GPT-6.3 Astra](openai-model-picker/references/gpt-6-3-astra.md)). The skill tells the agent to verify current prices and availability before a firm recommendation. To add a source, follow the checklist at the end of [references/sources.md](openai-model-picker/references/sources.md).
 
 - [Skill instructions](openai-model-picker/SKILL.md)
 - [Source register](openai-model-picker/references/sources.md)
 - [Model data and prices](openai-model-picker/references/model-data.md)
+- [GPT-6.3 Astra notes](openai-model-picker/references/gpt-6-3-astra.md)
 - [Full comparison tables](openai-model-picker/references/comparison.md)
 - [Worked example: Terminal-Bench-Science](openai-model-picker/references/terminal-bench-science.md)
