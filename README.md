@@ -43,3 +43,4 @@ The bundled data is dated (including OpenAI's GPT-6.2 launch material from 2026-
 - [GPT-6.3 Astra notes](openai-model-picker/references/gpt-6-3-astra.md)
 - [Full comparison tables](openai-model-picker/references/comparison.md)
 - [Worked example: Terminal-Bench-Science](openai-model-picker/references/terminal-bench-science.md)
+- [Changelog](CHANGELOG.md)
